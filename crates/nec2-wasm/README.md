@@ -1,6 +1,6 @@
 # nec2-wasm
 
-NEC-2, the Numerical Electromagnetics Code for wire antennas (method of moments), in WebAssembly. It is the engine of [nec2-rs](https://github.com/CyberDev-space/nec2-rs), a Rust port of the public-domain nec2c that is checked report by report against it.
+NEC-2, the Numerical Electromagnetics Code for wire antennas (method of moments), in WebAssembly. It is the engine of [nec2-rs](https://github.com/CyberDevSpace/nec2-rs), a Rust port of the public-domain nec2c that is checked report by report against it.
 
 You give it a deck of NEC cards. It returns the report in the layout of NEC-2 and the main results as numbers: impedances, currents, the power budget and patterns.
 
@@ -64,4 +64,4 @@ The computation runs in the thread that calls it. In a browser, call it from a W
 
 ## License
 
-MIT. Where the code comes from is described in [PROVENANCE.md](https://github.com/CyberDev-space/nec2-rs/blob/main/PROVENANCE.md).
+MIT. Where the code comes from is described in [PROVENANCE.md](https://github.com/CyberDevSpace/nec2-rs/blob/main/PROVENANCE.md).
